@@ -1,0 +1,7 @@
+{
+  "name": "MrDelivery Creative Studio",
+  "description": "A Michelin Cinematic Engine creative suite for generating viral marketing video prompts using the Vibe Coder persona.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
